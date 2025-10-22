@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-labelledby="title desc">
+  <title id="title">Small LAN Diagram — English and Thai Labels</title>
+  <desc id="desc">Three laptops connected with Ethernet cables to a central switch, and a printer also connected to the switch. Each laptop shows its IP address (192.168.10.11-13) and subnet mask 255.255.255.0; the printer has IP 192.168.10.50. Labels appear in English and Thai for educational clarity.</desc>
+
+  <defs>
+    <style><![CDATA[
+      text { font-family: 'Inter', 'Segoe UI', 'Noto Sans Thai', 'Helvetica', 'Arial', sans-serif; }
+      .title { font-size: 28px; font-weight: 700; fill: #111827; }
+      .subtitle { font-size: 16px; fill: #374151; }
+      .device-label { font-size: 16px; font-weight: 600; fill: #111827; }
+      .ip { font-size: 14px; fill: #1f2937; }
+      .small { font-size: 12px; fill: #4b5563; }
+
+      .switch-body { fill: #f3f4f6; stroke: #9ca3af; stroke-width: 2; }
+      .port { fill: #111827; rx: 2; }
+
+      .device-body { fill: #ffffff; stroke: #6b7280; stroke-width: 2; rx: 8; }
+      .device-base { fill: #e5e7eb; stroke: #9ca3af; stroke-width: 1.5; rx: 2; }
+
+      .printer-body { fill: #f8fafc; stroke: #6b7280; stroke-width: 2; rx: 10; }
+      .paper { fill: #ffffff; stroke: #d1d5db; rx: 2; }
+
+      .cable { stroke: #2563eb; stroke-width: 4; stroke-linecap: round; fill: none; }
+      .jack { fill: #2563eb; }
+
+      .subnet { fill: #f5f9ff; stroke: #dbeafe; stroke-width: 2; rx: 24; }
+      .legend { fill: #ffffff; stroke: #e5e7eb; rx: 12; }
+    ]]></style>
+  </defs>
+
+  <!-- Title -->
+  <text class="title" x="700" y="60" text-anchor="middle">Small LAN Diagram แผนผังเครือข่ายภายใน (LAN)</text>
+
+  <!-- Subnet backdrop -->
+  <rect class="subnet" x="80" y="100" width="1240" height="700" />
+  <text class="subtitle" x="100" y="130">Subnet 192.168.10.0/24 — หน้ากากเครือข่าย 255.255.255.0</text>
+
+  <!-- Central Switch -->
+  <g transform="translate(580, 375)">
+    <rect class="switch-body" width="240" height="90"/>
+    <!-- Ports -->
+    <rect class="port" x="15" y="35" width="18" height="10"/>
+    <rect class="port" x="42" y="35" width="18" height="10"/>
+    <rect class="port" x="69" y="35" width="18" height="10"/>
+    <rect class="port" x="96" y="35" width="18" height="10"/>
+    <rect class="port" x="123" y="35" width="18" height="10"/>
+    <rect class="port" x="150" y="35" width="18" height="10"/>
+    <rect class="port" x="177" y="35" width="18" height="10"/>
+    <rect class="port" x="204" y="35" width="18" height="10"/>
+
+    <text class="device-label" x="120" y="115" text-anchor="middle">Switch — สวิตช์เครือข่าย</text>
+    <text class="small" x="120" y="135" text-anchor="middle">Layer 2 switching</text>
+  </g>
+
+  <!-- Laptops -->
+  <!-- Laptop A -->
+  <g transform="translate(210, 140)">
+    <rect class="device-body" x="10" y="0" width="180" height="110"/>
+    <rect class="device-base" x="0" y="110" width="200" height="18"/>
+    <circle class="jack" cx="100" cy="128" r="5"/>
+
+    <text class="device-label" x="100" y="162" text-anchor="middle">Laptop A — โน้ตบุ๊ก A</text>
+    <text class="ip" x="100" y="186" text-anchor="middle">IP Address ที่อยู่ไอพี: 192.168.10.11</text>
+    <text class="ip" x="100" y="208" text-anchor="middle">Subnet Mask หน้ากากเครือข่าย: 255.255.255.0</text>
+  </g>
+
+  <!-- Laptop B -->
+  <g transform="translate(610, 140)">
+    <rect class="device-body" x="10" y="0" width="180" height="110"/>
+    <rect class="device-base" x="0" y="110" width="200" height="18"/>
+    <circle class="jack" cx="100" cy="128" r="5"/>
+
+    <text class="device-label" x="100" y="162" text-anchor="middle">Laptop B — โน้ตบุ๊ก B</text>
+    <text class="ip" x="100" y="186" text-anchor="middle">IP Address ที่อยู่ไอพี: 192.168.10.12</text>
+    <text class="ip" x="100" y="208" text-anchor="middle">Subnet Mask หน้ากากเครือข่าย: 255.255.255.0</text>
+  </g>
+
+  <!-- Laptop C -->
+  <g transform="translate(1010, 140)">
+    <rect class="device-body" x="10" y="0" width="180" height="110"/>
+    <rect class="device-base" x="0" y="110" width="200" height="18"/>
+    <circle class="jack" cx="100" cy="128" r="5"/>
+
+    <text class="device-label" x="100" y="162" text-anchor="middle">Laptop C — โน้ตบุ๊ก C</text>
+    <text class="ip" x="100" y="186" text-anchor="middle">IP Address ที่อยู่ไอพี: 192.168.10.13</text>
+    <text class="ip" x="100" y="208" text-anchor="middle">Subnet Mask หน้ากากเครือข่าย: 255.255.255.0</text>
+  </g>
+
+  <!-- Printer -->
+  <g transform="translate(1010, 610)">
+    <!-- Paper -->
+    <rect class="paper" x="54" y="-24" width="92" height="34"/>
+    <!-- Body -->
+    <rect class="printer-body" x="20" y="0" width="160" height="110"/>
+    <rect x="35" y="20" width="130" height="12" fill="#e5e7eb"/>
+    <rect x="35" y="42" width="130" height="8" fill="#e5e7eb"/>
+    <rect x="50" y="64" width="100" height="10" fill="#d1d5db"/>
+    <circle class="jack" cx="100" cy="128" r="5"/>
+
+    <text class="device-label" x="100" y="162" text-anchor="middle">Printer — เครื่องพิมพ์</text>
+    <text class="ip" x="100" y="186" text-anchor="middle">IP Address ที่อยู่ไอพี: 192.168.10.50</text>
+    <text class="ip" x="100" y="208" text-anchor="middle">Subnet Mask หน้ากากเครือข่าย: 255.255.255.0</text>
+  </g>
+
+  <!-- Ethernet Cables -->
+  <!-- From Laptop A to Switch (top center of switch at 700,375) -->
+  <path class="cable" d="M 310 268 C 380 300, 560 340, 700 375"/>
+  <!-- From Laptop B to Switch -->
+  <path class="cable" d="M 710 268 C 710 300, 700 340, 700 375"/>
+  <!-- From Laptop C to Switch -->
+  <path class="cable" d="M 1110 268 C 1040 300, 840 340, 700 375"/>
+  <!-- From Printer to Switch (bottom center of switch at 700,465) -->
+  <path class="cable" d="M 1110 610 C 1050 560, 870 510, 700 465"/>
+
+  <!-- Communication note -->
+  <text class="subtitle" x="700" y="330" text-anchor="middle">All devices can communicate within this subnet — อุปกรณ์ทั้งหมดสื่อสารกันได้ภายในซับเน็ตนี้</text>
+
+  <!-- Legend -->
+  <g transform="translate(90, 710)">
+    <rect class="legend" width="420" height="100"/>
+    <text class="legend-title" x="20" y="30">Legend — คำอธิบายสัญลักษณ์</text>
+    <!-- Sample cable line -->
+    <path class="cable" d="M 20 50 L 120 50"/>
+    <text class="legend-text" x="130" y="54">Ethernet cable — สายอีเทอร์เน็ต</text>
+    <circle class="jack" cx="20" cy="80" r="5"/>
+    <text class="legend-text" x="35" y="85">Network jack — ช่องเชื่อมต่อเครือข่าย</text>
+  </g>
+</svg>
